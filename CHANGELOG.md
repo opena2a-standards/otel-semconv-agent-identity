@@ -53,8 +53,9 @@ so entries are dated by proposal milestone rather than release version.
   the name `extensions/org.opena2a/registry.yaml` and its README use. (#9)
 - The note on `gen_ai.agent.public_key.algorithm` and `docs/USE-CASES.md` name
   the registries that hold its identifiers (RFC 9421 section 6.2 and RFC 7518
-  section 7.1) in place of RFC 7517 section 4.1, the `kty` parameter;
-  `examples/test_citations.py` keeps that citation out. (#15)
+  section 7.1) in place of RFC 7517 section 4.1, the `kty` parameter, and say
+  that the example value `ml-dsa-65` is in neither;
+  `examples/test_citations.py` checks both. (#15)
 
 ## 2026-06-15 — gen_ai.agent.* namespace sync
 
