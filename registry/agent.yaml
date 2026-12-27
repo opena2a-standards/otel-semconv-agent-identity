@@ -21,9 +21,12 @@ groups:
         note: >
           Case-sensitive algorithm identifier drawn from a consistent producer set spanning the
           classical, post-quantum, and symmetric families (for example Ed25519, ML-DSA-44, ML-DSA-65,
-          ML-DSA-87, Falcon-512, Falcon-1024, SLH-DSA), aligned with the JSON Web Key registries
-          (RFC 7517 section 4.1). Verifier behaviour on an unrecognized identifier SHOULD be
-          fail-closed: treat the key as opaque and refuse to verify, never best-effort.
+          ML-DSA-87, Falcon-512, Falcon-1024, SLH-DSA). These identifiers are not all in one registry.
+          The example values ed25519 and ml-dsa-65 are in the HTTP Signature Algorithms registry (set
+          up by RFC 9421 section 6.2). Ed25519, ML-DSA-44, ML-DSA-65 and ML-DSA-87 are in the JSON Web
+          Signature and Encryption Algorithms registry (set up by RFC 7518 section 7.1). Falcon-512,
+          Falcon-1024 and SLH-DSA are in neither. Verifier behaviour on an unrecognized identifier
+          SHOULD be fail-closed: treat the key as opaque and refuse to verify, never best-effort.
         examples:
           - "ed25519"
           - "ml-dsa-65"
